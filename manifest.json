@@ -1,0 +1,24 @@
+{
+  "name": "FIZONYX STUDENT VISION HUB",
+  "short_name": "FIZONYX Hub",
+  "description": "Create, customize, cache, and share your digital student vision card using QR Code and Web NFC. Powered by FIZ-ONYX.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f0f9ff",
+  "theme_color": "#0284c7",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://i.ibb.co/LD9pCY0m/1798598134133.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "https://i.ibb.co/LD9pCY0m/1798598134133.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
