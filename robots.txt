@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /admin.html
 
-Sitemap: https://fizonyx-student-hub.pages.dev/sitemap.xml
+Sitemap: https://fizonyx-student-vision-hub.pages.dev/sitemap.xml
